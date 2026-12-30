@@ -1,0 +1,12 @@
+{
+  "team": "",
+  "valid": null,
+  "removed": null,
+  "action_ids": [],
+  "energy_remaining": null,
+  "energy_percent": null,
+  "consumption": null,
+  "hours_remaining": null,
+  "colony_hours": null,
+  "mission_status": ""
+}

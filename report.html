@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARES-01 Missiya Hesabatı — ARES-01</title>
+<style>
+:root {
+  --bg: #12100e;
+  --panel: #1c1917;
+  --panel-alt: #221f1c;
+  --line: #3a342f;
+  --text: #ece6df;
+  --muted: #a89f94;
+  --accent: #e2703a;
+  --ok: #4caf7d;
+  --warn: #e0a63c;
+  --bad: #e05a4f;
+  --monitor: #4f8fe0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0 0 48px;
+  background: radial-gradient(circle at top, #2a1c14 0%, var(--bg) 55%);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+header.hero {
+  padding: 40px 32px 24px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(120deg, rgba(226, 112, 58, 0.18), transparent 65%);
+}
+header.hero h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: 0.5px; }
+header.hero p { margin: 2px 0; color: var(--muted); font-size: 14px; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+section { margin-top: 32px; }
+h2 {
+  font-size: 19px;
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+  letter-spacing: 0.4px;
+}
+h3 { font-size: 15px; margin: 18px 0 8px; color: var(--text); }
+p, li { font-size: 14px; }
+ul.explain { margin: 8px 0 0; padding-left: 20px; }
+ul.explain li { margin-bottom: 6px; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.card .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); }
+.card .value { font-size: 24px; font-weight: 600; margin-top: 4px; }
+.card .hint { font-size: 12px; color: var(--muted); margin-top: 2px; }
+table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 10px; overflow: hidden; }
+th, td { padding: 9px 12px; text-align: left; font-size: 13.5px; border-bottom: 1px solid var(--line); }
+th { background: var(--panel-alt); color: var(--muted); font-weight: 600; text-transform: uppercase; font-size: 11.5px; letter-spacing: 0.6px; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr.priority { background: rgba(226, 112, 58, 0.12); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+.badge.critical, .badge.insufficient { background: rgba(224, 90, 79, 0.2); color: var(--bad); }
+.badge.warning { background: rgba(224, 166, 60, 0.2); color: var(--warn); }
+.badge.monitor { background: rgba(79, 143, 224, 0.2); color: var(--monitor); }
+.badge.stable, .badge.stabilized { background: rgba(76, 175, 125, 0.2); color: var(--ok); }
+.up { color: var(--ok); font-weight: 600; }
+.down { color: var(--bad); font-weight: 600; }
+.flat { color: var(--muted); }
+.note { color: var(--muted); font-size: 13px; margin-top: 8px; }
+footer { max-width: 1120px; margin: 36px auto 0; padding: 16px 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+@media (max-width: 640px) {
+  header.hero { padding: 28px 18px 18px; }
+  main { padding: 0 14px; }
+  th, td { padding: 7px 8px; font-size: 12.5px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>ARES-01 Bərpa Hesabatı</h1>
+  <p>Komanda: ARES-01 · Hesabat tarixi: 2026-12-20 14:14</p>
+  <p>Mənbə fayllar: sectors.csv, resources.csv, sensors_dirty.csv, strategies.csv · Koloniya əhalisi: 240 nəfər</p>
+</header>
+<main>
+  <section>
+    <h2>Missiya icmalı</h2>
+    <div class="cards"><div class="card"><div class="label">Etibarlı qeyd</div><div class="value">1400</div><div class="hint">1500 sətirdən</div></div><div class="card"><div class="label">Atılan qeyd</div><div class="value">100</div><div class="hint">səbəblər aşağıda</div></div><div class="card"><div class="label">Enerji ehtiyatı</div><div class="value">1500.00</div><div class="hint">kWh</div></div><div class="card"><div class="label">Xalis istehlak</div><div class="value">130.00</div><div class="hint">kWh/saat</div></div><div class="card"><div class="label">Koloniya müddəti</div><div class="value">11.54</div><div class="hint">hədəf 10 saat</div></div><div class="card"><div class="label">Missiya statusu</div><div class="value"><span class="badge stabilized">STABILIZED</span></div><div class="hint">seçilmiş strategiya ilə</div></div></div>
+  </section>
+  <section>
+    <h2>1. Data keyfiyyəti</h2>
+    <p>Ümumi sətir: <strong>1500</strong> · etibarlı: <strong>1400</strong> · atılan: <strong>100</strong></p><table class=""><thead><tr><th>Atılma səbəbi</th><th class="num">Say</th><th class="num">Pay</th></tr></thead><tbody><tr><td>Təkrar sətir</td><td class="num">40</td><td class="num">2.67 %</td></tr><tr><td>Etibarlı aralıqdan kənar dəyər</td><td class="num">15</td><td class="num">1.00 %</td></tr><tr><td>Oxunmayan tarix</td><td class="num">10</td><td class="num">0.67 %</td></tr><tr><td>Qeyri-ədədi / sonlu olmayan dəyər</td><td class="num">10</td><td class="num">0.67 %</td></tr><tr><td>Naməlum sektor</td><td class="num">10</td><td class="num">0.67 %</td></tr><tr><td>Boş sətir</td><td class="num">5</td><td class="num">0.33 %</td></tr><tr><td>7 sütundan fərqli sətir</td><td class="num">5</td><td class="num">0.33 %</td></tr><tr><td>Uyğun gəlməyən metric/vahid</td><td class="num">5</td><td class="num">0.33 %</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>2. Sektor statistikası</h2>
+    <table class=""><thead><tr><th>Sektor</th><th>Metric / vahid</th><th class="num">Say</th><th class="num">Min</th><th class="num">Maks</th><th class="num">Orta</th></tr></thead><tbody><tr><td>OXY-02 <span class="note">Oxygen Station</span></td><td>oxygen / %</td><td class="num">280</td><td class="num">0.00</td><td class="num">50.00</td><td class="num">35.16</td></tr><tr><td>PWR-03 <span class="note">Power Station</span></td><td>energy / %</td><td class="num">280</td><td class="num">0.00</td><td class="num">36.00</td><td class="num">22.93</td></tr><tr><td>H2O-04 <span class="note">Hydro Station</span></td><td>water / %</td><td class="num">280</td><td class="num">0.00</td><td class="num">69.00</td><td class="num">53.78</td></tr><tr><td>AGR-05 <span class="note">Greenhouse</span></td><td>food / %</td><td class="num">280</td><td class="num">0.00</td><td class="num">83.00</td><td class="num">66.95</td></tr><tr><td>HAB-01 <span class="note">Habitat</span></td><td>temperature / C</td><td class="num">280</td><td class="num">10.20</td><td class="num">34.00</td><td class="num">22.51</td></tr></tbody></table><p class="note">Statistika yalnız təmizlənmiş qeydlərdən hesablanır; % və °C vahidləri qarışdırılmır.</p>
+  </section>
+  <section>
+    <h2>3. Resurs analizi</h2>
+    <table class=""><thead><tr><th>ID</th><th>Resurs</th><th>Sektor</th><th class="num">Tutum</th><th class="num">Ehtiyat</th><th class="num">İstehlak</th><th class="num">Ehtiyat %</th><th class="num">Qalan saat</th><th class="num">Risk</th></tr></thead><tbody><tr><td>R001</td><td>oxygen <span class="note">(L)</span></td><td>OXY-02</td><td class="num">10000.00</td><td class="num">3800.00</td><td class="num">200.00</td><td class="num">38.00 %</td><td class="num">19.00</td><td class="num"><span class="badge monitor">MONITOR</span></td></tr><tr class="priority"><td>R002</td><td>energy <span class="note">(kWh)</span></td><td>PWR-03</td><td class="num">5000.00</td><td class="num">1200.00</td><td class="num">180.00</td><td class="num">24.00 %</td><td class="num">6.67</td><td class="num"><span class="badge warning">WARNING</span></td></tr><tr><td>R003</td><td>water <span class="note">(L)</span></td><td>H2O-04</td><td class="num">20000.00</td><td class="num">11400.00</td><td class="num">300.00</td><td class="num">57.00 %</td><td class="num">38.00</td><td class="num"><span class="badge stable">STABLE</span></td></tr><tr><td>R004</td><td>food <span class="note">(kg)</span></td><td>AGR-05</td><td class="num">2000.00</td><td class="num">1420.00</td><td class="num">25.00</td><td class="num">71.00 %</td><td class="num">56.80</td><td class="num"><span class="badge stable">STABLE</span></td></tr></tbody></table><p class="note">Prioritet resurs: <strong>R002 — energy</strong>, ən az qalan müddət 6.67 saat. Cari ehtiyat yalnız resources.csv faylından götürülür.</p>
+  </section>
+  <section>
+    <h2>4. Strategiya</h2>
+    <h3>Seçilmiş tədbirlər</h3><table class=""><thead><tr><th>Kod</th><th>Tədbir</th><th>Təsir</th><th>Mənfi tərəf</th><th>Sektor</th></tr></thead><tbody><tr><td>A5</td><td>Ehtiyat batareyanı aktivləşdir</td><td>+300 kWh</td><td>Ehtiyat batareya istifadə olunur</td><td>PWR-03</td></tr><tr><td>A6</td><td>Günəş panellərini bərpa et</td><td>-25 kWh/saat</td><td>Texniki müdaxilə tələb olunur</td><td>PWR-03</td></tr><tr><td>A2</td><td>Logistikanı məhdudlaşdır</td><td>-15 kWh/saat</td><td>Daşınma zəifləyir</td><td>HAB-01</td></tr><tr><td>A4</td><td>Yaşayışda qənaət rejimi</td><td>-10 kWh/saat</td><td>Komfort azalır</td><td>HAB-01</td></tr></tbody></table><h3>Əvvəl / sonra</h3><table class=""><thead><tr><th>Göstərici</th><th class="num">Əvvəl</th><th class="num">Sonra</th><th class="num">Dəyişmə</th></tr></thead><tbody><tr><td>Enerji ehtiyatı (kWh)</td><td class="num">1200.00</td><td class="num">1500.00</td><td class="num"><span class="up">+300.00</span></td></tr><tr><td>Ehtiyat faizi (%)</td><td class="num">24.00</td><td class="num">30.00</td><td class="num"><span class="up">+6.00 %</span></td></tr><tr><td>Xalis istehlak (kWh/saat)</td><td class="num">180.00</td><td class="num">130.00</td><td class="num"><span class="up">−50.00</span></td></tr><tr><td>Enerji müddəti (saat)</td><td class="num">6.67</td><td class="num">11.54</td><td class="num"><span class="up">+4.87</span></td></tr><tr><td>Koloniya müddəti (saat)</td><td class="num">6.67</td><td class="num">11.54</td><td class="num"><span class="up">+4.87</span></td></tr><tr><td>Status</td><td class="num"><span class="badge insufficient">INSUFFICIENT</span></td><td class="num"><span class="badge stabilized">STABILIZED</span></td><td class="num">—</td></tr></tbody></table><h3>Əsaslandırma</h3><ul class="explain"><li>Başlanğıc vəziyyətdə enerji ehtiyatı 1200.00 kWh, xalis istehlak 180.00 kWh/saat idi; bu, 6.67 saat enerji verirdi və koloniyanın ən qısa müddətini məhz enerji müəyyən edirdi.</li><li>Seçilmiş 4 tədbir (A5, A6, A2, A4) ehtiyata +300.00 kWh əlavə edir və saatlıq xərci 50.00 kWh azaldır.</li><li>Nəticədə enerji 1500.00 kWh (30.00 %), istehlak 130.00 kWh/saat, enerji müddəti 11.54 saat, koloniya müddəti 11.54 saat olur (hədəf 10 saat).</li><li>Hədəf 1.54 saat marja ilə ödənilir, buna görə missiya statusu STABILIZED seçilir.</li><li>Seçilməyən tədbirlər: A1 — Tədqiqat laboratoriyasını dayandır (Elmi fəaliyyət dayanır); A3 — İstixananı qənaət rejiminə keçir (Qida istehsalı azalır). Onlar daha çox qənaət verə bilər, lakin hər birinin mənfi tərəfi var; seçilmiş kombinasiya hədəfi artıqlaması ilə ödədiyi üçün əlavə riskə ehtiyac qalmır.</li></ul><h3>Alternativ kombinasiyalar</h3><table class=""><thead><tr><th>Tədbirlər</th><th class="num">Enerji (kWh)</th><th class="num">İstehlak (kWh/saat)</th><th class="num">Koloniya saatı</th><th class="num">Status</th></tr></thead><tbody><tr><td>A1, A2, A5, A6</td><td class="num">1500.00</td><td class="num">120.00</td><td class="num">12.50</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr><tr><td>A1, A3, A5, A6</td><td class="num">1500.00</td><td class="num">120.00</td><td class="num">12.50</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr><tr><td>A1, A4, A5, A6</td><td class="num">1500.00</td><td class="num">125.00</td><td class="num">12.00</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr><tr><td>A2, A3, A5, A6</td><td class="num">1500.00</td><td class="num">125.00</td><td class="num">12.00</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr><tr><td>A1, A2, A3, A5</td><td class="num">1500.00</td><td class="num">130.00</td><td class="num">11.54</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr><tr class="priority"><td>A5, A6, A2, A4</td><td class="num">1500.00</td><td class="num">130.00</td><td class="num">11.54</td><td class="num"><span class="badge stabilized">STABILIZED</span></td></tr></tbody></table><p class="note">Tədbirlər yalnız enerji resursuna təsir edir; digər resursların müddəti dəyişmir. İşıqlandırılmış sətir seçilmiş strategiyadır.</p>
+  </section>
+</main>
+<footer>
+  Hesabat Python tərəfindən avtomatik yaradılıb · Hədəf: 10 saat ·
+  Nəticə: <span class="badge stabilized">STABILIZED</span>
+</footer>
+</body>
+</html>
