@@ -24,7 +24,7 @@ python main.py
 Lazım olduqda parametrlər:
 
 ```bash
-python main.py --team "Komanda adı" --actions A5,A6,A2,A4
+python main.py --team "ASTRA" --actions A5,A6,A2,A4
 python main.py --data-dir PROJECT_MARS_Dataset_Yekun --out-dir .
 ```
 
