@@ -8,9 +8,9 @@ edən Python proqramı. Yalnız standart kitabxana istifadə olunur (pandas/API 
 
 | Üzv | Vəzifə |
 | --- | --- |
-| _(Ad Soyad)_ | Data təmizləmə (`normalization.py`) |
-| _(Ad Soyad)_ | Resurs analizi və strategiya (`resources.py`, `strategy.py`) |
-| _(Ad Soyad)_ | Hesabat və təqdimat (`report.py`, `main.py`) |
+| _(Muradxan Bayramaliyev)_ | Data təmizləmə (`normalization.py`) |
+| _(Muradxan Bayramaliyev)_ | Resurs analizi və strategiya (`resources.py`, `strategy.py`) |
+| _(Lalə Səlimova)_ | Hesabat və təqdimat (`report.py`, `main.py`) |
 
 > `mission_result.json` faylındakı `team` sahəsini komanda adı ilə əvəz edin:
 > `python main.py --team "Komanda adı"` və ya `main.py` faylındakı `DEFAULT_TEAM`.
